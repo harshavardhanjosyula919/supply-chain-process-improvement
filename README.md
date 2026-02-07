@@ -120,12 +120,12 @@ This analysis identifies areas of opportunity to improve service levels across t
 ## Repository Structure
 
 ```
-├── README.md                      # This file
-├── 01_data_exploration.sql        # Network data profiling
-├── 02_process_analysis.sql        # Process efficiency analysis
-├── 03_root_cause_analysis.sql     # Exception root cause deep-dive
-├── 04_improvement_opportunities.sql # Service level improvement analysis
-└── findings_memo.md               # Executive summary memo
+├── README.md                              # This file
+├── 01_data_exploration.sql                # Network data profiling
+├── 02_process_analysis.sql                # Process efficiency analysis
+├── 03_root_cause_analysis.sql             # Exception root cause deep-dive
+├── 04_improvement_opportunities.sql       # Service level improvement analysis
+└── Strategic_Analysis_Memo.pdf            # Executive summary memo (formatted)
 ```
 
 ---
